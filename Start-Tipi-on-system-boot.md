@@ -43,7 +43,12 @@ These steps assume a `systemd` distro (the majority of common Linux distribution
          Active: inactive (dead)
     ```
 
-5. Reboot your system to test that Tipi starts up. If this all worked, you should now be able to manage tipi with `systemctl`:
+5. Enable the service
+```
+sudo systemctl enable tipi
+```
+
+6. Reboot your system to test that Tipi starts up. If this all worked, you should now be able to manage tipi with `systemctl`:
     ```
     # sudo systemctl status tipi
 
